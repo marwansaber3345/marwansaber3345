@@ -19,7 +19,7 @@
 
 ---
 
-> 🎓 **Second-year undergraduate student** at **Hurghada University**, Faculty of **Computer Science and Artificial Intelligence**.
+> 🎓 **Third-year undergraduate student** at **Hurghada University**, Faculty of **Computer Science and Artificial Intelligence**.
 >
 > Passionate about **problem solving** and building things for the web — from C++ algorithmic challenges to full websites.
 
