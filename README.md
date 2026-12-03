@@ -47,7 +47,7 @@
 
 | | |
 | --- | --- |
-| ⚙️ **[EF-Core](https://github.com/marwansaber3345/EF-Core)** · EF Core with .NET 8 learning repo: code-first, migrations, 1-1 / 1-M / M-M relationships, Fluent API, CRUD `C#` `.NET 8` | 🍽️ **[La Cascada Restaurant & Bakery](https://github.com/marwansaber3345/La-Cascada-Restaurant-and-Bakery)** · booking & reservation website for a Hurghada restaurant `HTML` `CSS` `JS` `Flask` |
+| ⚙️ **[EF-Core](https://github.com/marwansaber3345/EF-Core)** · EF Core with .NET 10 learning repo: code-first, migrations, 1-1 / 1-M / M-M relationships, Fluent API, CRUD `C#` `.NET 10` | 🍽️ **[La Cascada Restaurant & Bakery](https://github.com/marwansaber3345/La-Cascada-Restaurant-and-Bakery)** · booking & reservation website for a Hurghada restaurant `HTML` `CSS` `JS` `Flask` |
 | 🏦 **[Bank-System](https://github.com/marwansaber3345/Bank-System)** · console bank management system with role-based permissions `C++` `OOP` | 🤖 **n8n Automations** · applicant-filtering workflow built with a GDG team; booking, feedback & pharmacy stock workflows designed for a university hospital system `n8n` `Webhooks` |
 
 ---
