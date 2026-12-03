@@ -2,6 +2,9 @@
 <h3 align='center'>Computer Science Student · Backend .NET · n8n Automation · Competitive Programmer</h3>
 
 <p align='center'>
+  <a href='https://sabermarwan85-gqnzu.wordpress.com/hello-world/'>
+    <img src='https://img.shields.io/badge/Portfolio-21759B?style=for-the-badge&logo=wordpress&logoColor=white' alt='Portfolio'>
+  </a>
   <a href='https://www.linkedin.com/in/marwan-saber-a6a093406'>
     <img src='https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white' alt='LinkedIn'>
   </a>
