@@ -40,7 +40,7 @@
 
 ### 🏆 Competitive Programming
 
-- 🥇 **Codeforces**: [Marooooooooooooooooooooo](https://codeforces.com/profile/Marooooooooooooooooooooo) · **410+ problems solved**, max rating **1025**
+- 🥇 **Codeforces**: [Marooooooooooooooooooooo](https://codeforces.com/profile/Marooooooooooooooooooooo) 
 - 🏅 **ECPC** (Egyptian Collegiate Programming Contest) experience
 - 🧠 Training daily on **Data Structures & Algorithms** in C++
 
