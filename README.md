@@ -7,10 +7,7 @@
   </a>
   <a href='https://www.linkedin.com/in/marwan-saber-a6a093406'>
     <img src='https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white' alt='LinkedIn'>
-  </a>
-  <a href='https://leetcode.com/u/marooooooo/'>
-    <img src='https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black' alt='LeetCode'>
-  </a>
+
   <a href='https://codeforces.com/profile/Marooooooooooooooooooooo'>
     <img src='https://img.shields.io/badge/Codeforces-1F8AC4?style=for-the-badge&logo=Codeforces&logoColor=white' alt='Codeforces'>
   </a>
